@@ -1,0 +1,14 @@
+package handler
+
+import "{{ .ModuleName }}/internal/app/usecases"
+
+// {{ .ServiceName }}Handler handles HTTP requests
+type {{ .ServiceName }}Handler struct {
+	usecase usecases.{{ .ServiceName }}Usecase
+}
+
+func New{{ .ServiceName }}Handler(u usecases.{{ .ServiceName }}Usecase) *{{ .ServiceName }}Handler {
+	return &{{ .ServiceName }}Handler{
+		usecase: u,
+	}
+}

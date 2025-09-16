@@ -1,0 +1,7 @@
+.env
+.env.example
+.air.toml
+cmd/main.go
+internal
+tmp
+log.txt
